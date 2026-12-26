@@ -179,7 +179,7 @@ python benchmark.py
 
 Группа: ИТ-4
 
-Репозиторий: [Добавить ссылку на GitHub]
+Репозиторий: https://github.com/3vonochek/habit-tracker-cli.git
 
 ## Лицензия
 
